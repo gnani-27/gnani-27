@@ -1,29 +1,241 @@
-<h1 align="center">Hi 👋, I'm Gnanendra P</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=gnanendrapgnani&label=Profile%20views&color=0e75b6&style=flat" alt="gnanendrapgnani" /> </p>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:0f172a,100:111827&height=220&section=header&text=GNANENDRA%20P&fontSize=52&fontColor=FFFFFF&fontAlignY=42&desc=FULL-STACK%20ENGINEER%20%7C%20CLOUD%20%7C%20DEVOPS&descSize=18&descAlignY=65&descColor=38BDF8" width="100%" />
 
-- 🔭 I’m currently working on **E-commerce**
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Building+Scalable+Web+Applications;Cloud-Native+Architecture;DevOps+%26+Infrastructure+Automation;Full-Stack+%26+Mobile+Development" alt="Typing SVG" />
+</a>
 
-- 🌱 I’m currently learning **React, nodejs and mongoDB**
+<br />
 
-- 👨‍💻 All of my projects are available at [https://gnanendrap.netlify.app/])
+<a href="https://gnanendrap.netlify.app">
+<img src="https://img.shields.io/badge/PORTFOLIO-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+<a href="https://linkedin.com/in/gnanendra.p">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:workgnanendrap27@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-FFFFFF?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+</a>
 
-- 💬 Ask me about **HTML, CSS, JavaScript, Bootstrap, Tailwind CSS, jQuery, Git**
+<br /><br />
 
-- 📫 How to reach me **workgnanendrap27@gmail.com**
+<img src="https://komarev.com/ghpvc/?username=gnanendrapgnani&style=flat-square&color=38BDF8&label=PROFILE+VIEWS" />
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/gnanendra_27" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="gnanendra_27" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/gnanendra.p" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="gnanendra.p" height="30" width="40" /></a>
-</p>
+</div>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=gnanendrapgnani&show_icons=true&locale=en&layout=compact" alt="gnanendrapgnani" /></p>
+## `About Me`
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=gnanendrapgnani&show_icons=true&locale=en" alt="gnanendrapgnani" /></p>
+> Software engineer passionate about building scalable, secure, and maintainable applications.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=gnanendrapgnani&" alt="gnanendrapgnani" /></p>
+- Full-Stack Software Engineer with **3+ years of experience**
+- Building **web applications, backend systems, and mobile apps**
+- Experienced with **React, Next.js, Node.js, and TypeScript**
+- Working with **Azure Cloud, Docker, Terraform, and CI/CD**
+- Developing **cloud-native applications and infrastructure**
+- Exploring **AI Agents, System Design, and scalable architectures**
+
+---
+
+## `Tech Stack`
+
+<div align="center">
+
+### Frontend
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,tailwind,html,css,vite" />
+
+### Backend
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,java,python" />
+
+### Mobile
+
+<img src="https://skillicons.dev/icons?i=react,android" />
+
+### Database
+
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis" />
+
+### Cloud & DevOps
+
+<img src="https://skillicons.dev/icons?i=azure,docker,terraform,linux,git,github" />
+
+### Tools
+
+<img src="https://skillicons.dev/icons?i=vscode,figma,postman,vercel" />
+
+</div>
+
+---
+
+## `Engineering Areas`
+
+<table>
+<tr>
+<td width="50%">
+
+### ⚡ Frontend Engineering
+
+- React & Next.js
+- TypeScript
+- Server Components
+- Responsive Design
+- Tailwind CSS
+- Redux Toolkit
+- RTK Query
+
+</td>
+
+<td width="50%">
+
+### ⚙️ Backend Engineering
+
+- Node.js
+- Express.js
+- NestJS
+- REST API Design
+- Authentication & Authorization
+- MongoDB
+- PostgreSQL
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### ☁️ Cloud Infrastructure
+
+- Microsoft Azure
+- Azure Container Apps
+- Azure Container Registry
+- Azure Blob Storage
+- Terraform
+- Docker
+- Cloud Networking
+
+</td>
+
+<td width="50%">
+
+### 🚀 DevOps
+
+- Azure DevOps
+- CI/CD Pipelines
+- Infrastructure as Code
+- Container Deployment
+- Monitoring
+- Application Insights
+- Linux
+
+</td>
+</tr>
+</table>
+
+---
+
+## `Featured Projects`
+
+### 🛒 E-Commerce Marketplace
+
+Building a scalable multi-vendor marketplace with modern commerce architecture.
+
+`Next.js` · `TypeScript` · `Node.js` · `MongoDB` · `Azure` · `Stripe` · `Razorpay`
+
+- Multi-vendor architecture
+- Vendor onboarding and verification
+- Product and inventory management
+- Multi-currency support
+- Payment integrations
+- Cloud image processing
+- Admin management
+
+---
+
+### 🎓 Learning Management System
+
+Modern learning platform with web and mobile applications.
+
+`Next.js` · `React Native` · `Expo` · `NestJS` · `PostgreSQL`
+
+- Learning management
+- Quiz and assessment systems
+- Mobile application
+- Backend APIs
+- Notification systems
+
+---
+
+### ☁️ Cloud Infrastructure & Automation
+
+Infrastructure and deployment automation using modern DevOps practices.
+
+`Azure` · `Docker` · `Terraform` · `Azure DevOps`
+
+- Infrastructure as Code
+- Automated CI/CD
+- Containerized applications
+- Azure Container Apps
+- Environment-based deployments
+- Cloud infrastructure management
+
+---
+
+## `GitHub Analytics`
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=gnanendrapgnani&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gnanendrapgnani&layout=compact&theme=github_dark&hide_border=true" />
+
+<br /><br />
+
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=gnanendrapgnani&theme=github-dark-blue&hide_border=true" />
+
+</div>
+
+---
+
+## `Contribution Graph`
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=gnanendrapgnani&theme=github-compact&hide_border=true&area=true" width="100%" />
+
+</div>
+
+---
+
+## `Currently Exploring`
+
+<div align="center">
+
+`System Design` &nbsp;·&nbsp;
+`AI Agents` &nbsp;·&nbsp;
+`NestJS` &nbsp;·&nbsp;
+`Cloud Architecture` &nbsp;·&nbsp;
+`DevOps Automation`
+
+</div>
+
+---
+
+<div align="center">
+
+### Let's Build Something Great.
+
+<a href="https://gnanendrap.netlify.app">Portfolio</a>
+&nbsp; • &nbsp;
+<a href="https://linkedin.com/in/gnanendra.p">LinkedIn</a>
+&nbsp; • &nbsp;
+<a href="mailto:workgnanendrap27@gmail.com">Contact Me</a>
+
+<br />
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,100:111827&height=80&section=footer" width="100%" />
+
+</div>
