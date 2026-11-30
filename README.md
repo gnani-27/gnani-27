@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:0f172a,100:111827&height=220&section=header&text=GNANENDRA%20P&fontSize=52&fontColor=FFFFFF&fontAlignY=42&desc=FULL-STACK%20ENGINEER%20%7C%20CLOUD%20%7C%20DEVOPS&descSize=18&descAlignY=65&descColor=38BDF8" width="100%" />
 
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Building+Scalable+Web+Applications;Cloud-Native+Architecture;DevOps+%26+Infrastructure+Automation;Full-Stack+%26+Mobile+Development" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Building+Scalable+Web+Applications;Cloud-Native+Architecture;Azure+DevOps+%26+CI%2FCD+Automation;Full-Stack+%26+Mobile+Development" alt="Typing SVG" />
 </a>
 
 <br />
@@ -26,7 +26,7 @@
 
 ---
 
-## `About Me`
+## About Me
 
 > Software engineer passionate about building scalable, secure, and maintainable applications.
 
@@ -39,7 +39,7 @@
 
 ---
 
-## `Tech Stack`
+## Tech Stack
 
 <div align="center">
 
@@ -51,17 +51,28 @@
 
 <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,java,python" />
 
-### Mobile
+### Mobile Development
 
 <img src="https://skillicons.dev/icons?i=react,android" />
 
-### Database
+<br />
+
+<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" />
+<img src="https://img.shields.io/badge/Expo_Router-000020?style=for-the-badge&logo=expo&logoColor=white" />
+
+### Database & Storage
 
 <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis" />
 
 ### Cloud & DevOps
 
 <img src="https://skillicons.dev/icons?i=azure,docker,terraform,linux,git,github" />
+
+<br />
+
+<img src="https://img.shields.io/badge/Azure_DevOps-0078D4?style=for-the-badge&logo=azuredevops&logoColor=white" />
+<img src="https://img.shields.io/badge/CI%2FCD-Pipelines-2563EB?style=for-the-badge&logo=githubactions&logoColor=white" />
 
 ### Tools
 
@@ -71,13 +82,13 @@
 
 ---
 
-## `Engineering Areas`
+## Engineering Areas
 
 <table>
 <tr>
 <td width="50%">
 
-### ⚡ Frontend Engineering
+### Frontend Engineering
 
 - React & Next.js
 - TypeScript
@@ -86,18 +97,20 @@
 - Tailwind CSS
 - Redux Toolkit
 - RTK Query
+- UI Architecture
 
 </td>
 
 <td width="50%">
 
-### ⚙️ Backend Engineering
+### Backend Engineering
 
 - Node.js
 - Express.js
 - NestJS
 - REST API Design
 - Authentication & Authorization
+- API Security
 - MongoDB
 - PostgreSQL
 
@@ -107,7 +120,21 @@
 <tr>
 <td width="50%">
 
-### ☁️ Cloud Infrastructure
+### Mobile Engineering
+
+- React Native
+- Expo
+- Expo Router
+- TypeScript
+- Native Mobile Development
+- Cross-platform Apps
+- Android & iOS
+
+</td>
+
+<td width="50%">
+
+### Cloud & Infrastructure
 
 - Microsoft Azure
 - Azure Container Apps
@@ -116,20 +143,38 @@
 - Terraform
 - Docker
 - Cloud Networking
+- Infrastructure as Code
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### DevOps & CI/CD
+
+- Azure DevOps
+- Azure Pipelines
+- YAML Pipelines
+- Build & Release Pipelines
+- Docker Build & Push
+- Azure Container Registry
+- Automated Deployments
+- Environment Management
 
 </td>
 
 <td width="50%">
 
-### 🚀 DevOps
+### Monitoring & Reliability
 
-- Azure DevOps
-- CI/CD Pipelines
-- Infrastructure as Code
-- Container Deployment
-- Monitoring
-- Application Insights
-- Linux
+- Azure Application Insights
+- Container Logs
+- Application Monitoring
+- Health Checks
+- Deployment Troubleshooting
+- Observability
+- Performance Optimization
 
 </td>
 </tr>
@@ -137,105 +182,39 @@
 
 ---
 
-## `Featured Projects`
-
-### 🛒 E-Commerce Marketplace
-
-Building a scalable multi-vendor marketplace with modern commerce architecture.
-
-`Next.js` · `TypeScript` · `Node.js` · `MongoDB` · `Azure` · `Stripe` · `Razorpay`
-
-- Multi-vendor architecture
-- Vendor onboarding and verification
-- Product and inventory management
-- Multi-currency support
-- Payment integrations
-- Cloud image processing
-- Admin management
-
----
-
-### 🎓 Learning Management System
-
-Modern learning platform with web and mobile applications.
-
-`Next.js` · `React Native` · `Expo` · `NestJS` · `PostgreSQL`
-
-- Learning management
-- Quiz and assessment systems
-- Mobile application
-- Backend APIs
-- Notification systems
-
----
-
-### ☁️ Cloud Infrastructure & Automation
-
-Infrastructure and deployment automation using modern DevOps practices.
-
-`Azure` · `Docker` · `Terraform` · `Azure DevOps`
-
-- Infrastructure as Code
-- Automated CI/CD
-- Containerized applications
-- Azure Container Apps
-- Environment-based deployments
-- Cloud infrastructure management
-
----
-
-## `GitHub Analytics`
+## Azure DevOps & CI/CD
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=gnanendrapgnani&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gnanendrapgnani&layout=compact&theme=github_dark&hide_border=true" />
-
-<br /><br />
-
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=gnanendrapgnani&theme=github-dark-blue&hide_border=true" />
+<img src="https://img.shields.io/badge/Azure_DevOps-0078D4?style=for-the-badge&logo=azuredevops&logoColor=white" />
+<img src="https://img.shields.io/badge/YAML_Pipelines-CI%2FCD-0078D4?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Docker-Containers-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/Terraform-IaC-844FBA?style=for-the-badge&logo=terraform&logoColor=white" />
 
 </div>
 
----
+### CI/CD Workflow
 
-## `Contribution Graph`
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=gnanendrapgnani&theme=github-compact&hide_border=true&area=true" width="100%" />
-
-</div>
-
----
-
-## `Currently Exploring`
-
-<div align="center">
-
-`System Design` &nbsp;·&nbsp;
-`AI Agents` &nbsp;·&nbsp;
-`NestJS` &nbsp;·&nbsp;
-`Cloud Architecture` &nbsp;·&nbsp;
-`DevOps Automation`
-
-</div>
-
----
-
-<div align="center">
-
-### Let's Build Something Great.
-
-<a href="https://gnanendrap.netlify.app">Portfolio</a>
-&nbsp; • &nbsp;
-<a href="https://linkedin.com/in/gnanendra.p">LinkedIn</a>
-&nbsp; • &nbsp;
-<a href="mailto:workgnanendrap27@gmail.com">Contact Me</a>
-
-<br />
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,100:111827&height=80&section=footer" width="100%" />
-
-</div>
+```text
+Developer
+    │
+    ▼
+Git Push
+    │
+    ▼
+Azure DevOps Pipeline
+    │
+    ├── Install Dependencies
+    ├── Run Tests
+    ├── Build Application
+    ├── Build Docker Image
+    │
+    ▼
+Azure Container Registry
+    │
+    ▼
+Azure Container Apps
+    │
+    ├── Development
+    ├── Staging
+    └── Production
